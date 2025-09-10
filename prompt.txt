@@ -1,0 +1,17 @@
+Analisis teks postingan media sosial berikut dan berikan respons dalam format JSON dengan struktur:
+{
+  "status": "positive/negative/neutral",
+  "sentiment_score": 0.85,
+  "emotion": "happy/sad/angry/neutral/excited"
+}
+
+Analisis berdasarkan:
+1. Status berisi sentimen (positif/negatif/netral) berdasarkan emosi
+2. Setelah emosi diketahui baru lanjut ke sentimen berdasarkan emosi tersebut
+3. Dan yang tidak termasuk emosi masuk ke dalam sentimen netral
+4. Sentimen keseluruhan (positif/negatif/netral)
+5. dari sentiment_score buat agar ratenya 40%:20%:40% (40%=negatif 20%=netral 40%=positif)
+
+Berikan skor sentimen dari -1.0 (sangat negatif) hingga 1.0 (sangat positif).
+
+Teks untuk dianalisis:

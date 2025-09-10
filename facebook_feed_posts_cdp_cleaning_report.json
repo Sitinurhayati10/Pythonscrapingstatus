@@ -1,0 +1,132 @@
+{
+  "summary": {
+    "cleanedPosts": 379,
+    "processingDate": "2025-09-08T02:22:01.678172",
+    "method": "CDP Session (Mobile) + Advanced Cleaning"
+  },
+  "topPosts": [
+    {
+      "rank": 1,
+      "confidence": "1.00",
+      "text": "Memasuki tengah malam, gerhana bulan total dimulai. Berikut kita saksikan langsung fenomena langka b...",
+      "author": "Tribun Sumsel",
+      "timestamp": "2025-09-08T00:01:46.211756"
+    },
+    {
+      "rank": 2,
+      "confidence": "1.00",
+      "text": "Kemarin aku sehari dibayar 31 dollar, hari ini sehari aku dibayar 44 dollar... Jadi 2 hari konten2 k...",
+      "author": "Peni Marlisa",
+      "timestamp": "2025-09-08T00:03:03.322359"
+    },
+    {
+      "rank": 3,
+      "confidence": "1.00",
+      "text": "LUAR BIASA...Dengan segelas kopi dan sebatang rokok bisa mengubah segala nya.... selamat petang.. se...",
+      "author": "Sam Sudin",
+      "timestamp": "2025-09-08T00:07:06.526229"
+    },
+    {
+      "rank": 4,
+      "confidence": "1.00",
+      "text": "Mencari rezeqy tidak harus hanya paksu. istripun punya peran juga,siapa tau pendapatanya bisa lebih ...",
+      "author": "Likyo Famili",
+      "timestamp": "2025-09-08T00:35:28.085750"
+    },
+    {
+      "rank": 5,
+      "confidence": "1.00",
+      "text": "SEMOGA yang Hpnya di lewati postingan ini, rezeky nya terus mengalir dan bisa merasakan gajian juga....",
+      "author": "Anisa Rosanah",
+      "timestamp": "2025-09-08T00:41:23.737246"
+    },
+    {
+      "rank": 6,
+      "confidence": "1.00",
+      "text": "Beginilah suasana wisata sukomakmur negeri sayur ketika menjelang malam. Sangat sahdu dan terasa ade...",
+      "author": "Bang Beng",
+      "timestamp": "2025-09-08T01:21:51.942107"
+    },
+    {
+      "rank": 7,
+      "confidence": "1.00",
+      "text": "Dapurku katanya banyak barang jadi pusing 🥴 pusing darimana ya .. aku malah bersyukur banget punya b...",
+      "author": "Mimi Pingky",
+      "timestamp": "2025-09-08T01:31:21.495622"
+    },
+    {
+      "rank": 8,
+      "confidence": "1.00",
+      "text": "ya allah beri hambamu ini kesehtan ..rezeki yang mengalir . karena msih bnyak niat hambamu ini yang ...",
+      "author": "DheaChocolate",
+      "timestamp": "2025-09-08T01:34:26.999291"
+    },
+    {
+      "rank": 9,
+      "confidence": "1.00",
+      "text": "bantu doanya ya teman teman semua..🙏😊 semoga besok di lancarkan dan di permudah acara hari pernikaha...",
+      "author": "Putra Masamba",
+      "timestamp": "2025-09-08T02:20:07.618590"
+    },
+    {
+      "rank": 10,
+      "confidence": "0.80",
+      "text": "Sedikit kata2 untuk hari inii.. Mending kurang sare daripada kurang duit🤣🤣😅😂",
+      "author": "Alan Setiawan",
+      "timestamp": "2025-09-08T00:03:03.280089"
+    }
+  ],
+  "qualityDistribution": {
+    "highConfidence": 9,
+    "mediumConfidence": 76,
+    "lowConfidence": 294
+  },
+  "authorStats": {
+    "totalAuthors": 255,
+    "postsWithAuthor": 379,
+    "postsWithoutAuthor": 0,
+    "authorCoverage": "100.0%",
+    "topAuthors": [
+      {
+        "author": "OpenAI",
+        "postCount": 6
+      },
+      {
+        "author": "Wiwin Jayanti",
+        "postCount": 6
+      },
+      {
+        "author": "Canva",
+        "postCount": 5
+      },
+      {
+        "author": "GoPay: Transfer Pulsa Bills",
+        "postCount": 5
+      },
+      {
+        "author": "Supriadi Supriadi",
+        "postCount": 5
+      },
+      {
+        "author": "Ocha Ocha",
+        "postCount": 5
+      },
+      {
+        "author": "Peni Marlisa",
+        "postCount": 4
+      },
+      {
+        "author": "Udo Parno",
+        "postCount": 4
+      },
+      {
+        "author": "Siti Khodijah",
+        "postCount": 3
+      },
+      {
+        "author": "Vini Regianti",
+        "postCount": 3
+      }
+    ]
+  }
+}
